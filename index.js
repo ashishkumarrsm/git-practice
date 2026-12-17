@@ -2,7 +2,7 @@ const express = require('express');
 
 const app = express()
 
-app.length("/",async(req,res)=>{
+app.get("/",async(req,res)=>{
     res.send("hello bro ")
 })
 
